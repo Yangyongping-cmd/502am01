@@ -28,3 +28,22 @@ python-dotenv==1.0.0
 
 # 日期时间处理
 python-dateutil==2.8.2
+
+# ==================== 分布式实时流处理新增依赖 ====================
+
+# Apache Kafka - 消息中间件
+confluent-kafka==2.3.0
+kafka-python==2.0.2
+
+# Redis - 持久化存储
+redis==5.0.1
+hiredis==2.3.2
+
+# Apache Flink - 实时流处理
+apache-flink==1.18.0
+
+# 消息队列和序列化
+msgpack==1.0.7
+
+# 连接池
+tenacity==8.2.3
